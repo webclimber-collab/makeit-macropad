@@ -7,10 +7,10 @@
 #   (Hugo の記事書き用)
 # Mac 専用 (Cmd ベース。Windows では Cmd を Ctrl に置き換えた別版が要る)
 # 液晶は ASCII のみのため、ラベルは英字にしている。日本語の対応はコメント参照
-# 横プレビュー (Cmd+K のあと V) は、Adafruit 公式の書き方にならって
-#   [Keycode.COMMAND, 'K', -Keycode.COMMAND, 'V'] としている
-#   (Cmd を押したまま K、Cmd を離してから V)。全面プレビューにしたいときは
-#   [Keycode.COMMAND, Keycode.SHIFT, 'V'] に差し替える
+# プレビューは Cmd+Shift+V (全面プレビュー)。
+#   当初は横プレビュー (Cmd+K のあと V の2段階) にしていたが、HID のキー送信では
+#   VS Code が2段階コードを受け取らなかったため、1発で送れる全面プレビューに
+#   変更した (2026-12-03 実機確認。2画面運用では全面を別画面に置く方が使いやすい)
 
 from adafruit_hid.keycode import Keycode # REQUIRED if using Keycode.* values
 
@@ -30,9 +30,9 @@ app = {                # REQUIRED dict, must be named 'app'
         (0x004060, 'def', [Keycode.F12]),
         (0x004060, 'back', [Keycode.CONTROL, '-']),
         (0x280048, 'dup', [Keycode.SHIFT, Keycode.OPTION, Keycode.DOWN_ARROW]),
-        # 4th row ---------- 行削除 / 横プレビュー / 折返し
+        # 4th row ---------- 行削除 / プレビュー / 折返し
         (0x400000, 'delLn', [Keycode.COMMAND, Keycode.SHIFT, 'K']),
-        (0x232323, 'prev', [Keycode.COMMAND, 'K', -Keycode.COMMAND, 'V']),
+        (0x232323, 'prev', [Keycode.COMMAND, Keycode.SHIFT, 'V']),
         (0x101010, 'wrap', [Keycode.OPTION, 'Z']),
         # Encoder button --- コマンドパレット
         (0x232323, '', [Keycode.COMMAND, Keycode.SHIFT, 'P'])

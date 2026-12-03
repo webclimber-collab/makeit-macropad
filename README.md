@@ -36,7 +36,7 @@ Copy the `.py` files into the `macros` folder on the **CIRCUITPY** drive. That's
 - **macOS only.** These layers are built around the Command key. For Windows, most entries work if you replace `COMMAND` with `CONTROL`.
 - **Labels are ASCII only**, because the MacroPad's display font has no Japanese glyphs.
 - **darktable layer:** darktable has no dedicated "pick" shortcut, so the pick key sends Space (toggle selection) instead. The compare key (`\`) is the darkroom snapshot comparison.
-- **VS Code layer:** the preview key uses the two-step chord Cmd+K then V (preview to the side). For a full preview, replace that entry's sequence with Cmd+Shift+V.
+- **VS Code layer:** the preview key sends Cmd+Shift+V (full preview). A two-step chord (Cmd+K then V, for preview to the side) was tried first, but VS Code does not reliably receive chord sequences sent as HID keystrokes.
 
 ## Make it yours
 
