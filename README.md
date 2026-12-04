@@ -4,6 +4,9 @@ Seven macro layers for the [Adafruit MacroPad RP2040](https://www.adafruit.com/p
 
 Turn the rotary encoder to switch layers. Each key lights up in its layer's theme color, and the display shows what every key does — no companion app, no configuration software. Everything is a plain text file you can read and edit.
 
+A full write-up of why each layer is laid out this way (in Japanese) is on the author's site, *make it*:
+https://makeit.webclimbers.info/made-it/3macropad/
+
 ## Layers
 
 | File | Layer | What it's for |

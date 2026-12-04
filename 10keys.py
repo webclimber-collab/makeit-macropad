@@ -3,11 +3,11 @@
 #
 # SPDX-License-Identifier: MIT
 #
-# ファイル名: 10keys.py
-# このプログラムは: Adafruit の MACROPAD Hotkeys サンプル (numpad) を
-#   テンキー用に変更したもの (電話タイプ配置、Enter 追加、色をそろえた版)
-# Mac 専用 (Cmd は使わないが、他のレイヤーとそろえて Mac 前提)
-# 液晶は ASCII のみのため、ラベルは英字にしている
+# File: 10keys.py
+# About: Numpad layer modified from Adafruit's MACROPAD Hotkeys sample
+#   (phone-style layout, Enter added, colors unified)
+# Mac only (uses no Cmd keys, but Mac-oriented like the other layers)
+# Labels are in English because the LCD displays ASCII only
 
 from adafruit_hid.keycode import Keycode # REQUIRED if using Keycode.* values
 

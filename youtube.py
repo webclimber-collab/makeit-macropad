@@ -3,13 +3,13 @@
 #
 # SPDX-License-Identifier: MIT
 #
-# ファイル名: youtube.py
-# このプログラムは: Adafruit の MACROPAD Hotkeys サンプルを YouTube 用に変更したもの
-#   (2026-12-03: 4 行目のタブ移動を字幕 (C) とミュート (M) に差し替え。
-#    タブ移動はブラウザレイヤーへ移した)
-# Mac 専用。液晶は ASCII のみのため、ラベルは英字にしている
-# 注意: 元のコード内コメントに混ざっていた別アプリ用サンプル
-#   (Path-drawing tool / Save for web など) は除去済み
+# File: youtube.py
+# About: YouTube layer modified from Adafruit's MACROPAD Hotkeys sample
+#   (2026-12-03: 4th-row tab keys replaced with captions (C) and mute (M);
+#    tab switching moved to the browser layer)
+# Mac only. Labels are in English because the LCD displays ASCII only
+# Note: leftover sample comments for other apps
+#   (Path-drawing tool / Save for web, etc.) have been removed
 
 from adafruit_hid.keycode import Keycode # REQUIRED if using Keycode.* values
 

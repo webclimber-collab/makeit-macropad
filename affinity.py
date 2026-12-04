@@ -3,11 +3,11 @@
 #
 # SPDX-License-Identifier: MIT
 #
-# ファイル名: affinity.py
-# このプログラムは: Adafruit の MACROPAD Hotkeys サンプルを Affinity 用に変更したもの
-#   (2026-12-03: 空いていた 4 行目中央に redo を追加)
-# Mac 専用 (Cmd ベース)。Affinity 側で回転 (Ctrl+L / Ctrl+R) の割当てが必要
-# 液晶は ASCII のみのため、ラベルは英字にしている
+# File: affinity.py
+# About: Affinity layer modified from Adafruit's MACROPAD Hotkeys sample
+#   (2026-12-03: added redo to the empty center key of the 4th row)
+# Mac only (Cmd-based). Rotation (Ctrl+L / Ctrl+R) must be assigned in Affinity
+# Labels are in English because the LCD displays ASCII only
 
 from adafruit_hid.keycode import Keycode # REQUIRED if using Keycode.* values
 

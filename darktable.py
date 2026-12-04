@@ -2,16 +2,15 @@
 #
 # SPDX-License-Identifier: MIT
 #
-# ファイル名: darktable.py
-# このプログラムは: Adafruit の MACROPAD Hotkeys の形式で作った
-#   darktable 選別 (ライトテーブル) 専用レイヤー
-# Mac 専用。darktable のショートカットは Ctrl ベース (macOS でも Ctrl) なので注意
-# 液晶は ASCII のみのため、ラベルは英字にしている。日本語の対応はコメント参照
-# 要確認: darktable 側のキー割当てと手元で一致させること。
-#   特に pick は darktable に専用キーがないため、選択トグル (Space) で代用している。
-#   緑ラベル (F3) にしたければ 'pick' のキーを [Keycode.F3] に差し替える。
-#   compare (\) は darkroom でのスナップショット比較。ライトテーブルでは効かないので
-#   develop (d) で darkroom へ行ってから使う。
+# File: darktable.py
+# About: darktable culling layer (lighttable) in Adafruit MACROPAD Hotkeys format
+# Mac only. Note: darktable shortcuts are Ctrl-based even on macOS
+# Labels are in English because the LCD displays ASCII only
+# Check against your darktable key assignments:
+#   'pick' has no dedicated key in darktable, so it uses the selection toggle (Space).
+#   Change 'pick' to [Keycode.F3] if you prefer the green color label.
+#   compare (\) is snapshot comparison in the darkroom; it does not work in the lighttable,
+#   so go to the darkroom with develop (d) first.
 
 from adafruit_hid.keycode import Keycode # REQUIRED if using Keycode.* values
 
@@ -19,19 +18,19 @@ app = {                # REQUIRED dict, must be named 'app'
     'name' : 'Photo',  # Application name
     'macros' : [       # List of button macros...
         # COLOR    LABEL    KEY SEQUENCE
-        # 1st row ---------- 星1 / 星3 / 星5
+        # 1st row ---------- star 1 / star 3 / star 5
         (0x151500, 'star1', ['1']),
         (0x353500, 'star3', ['3']),
         (0x484800, 'star5', ['5']),
-        # 2nd row ---------- 星なし / 却下 / ピック
+        # 2nd row ---------- no star / reject / pick
         (0x0A0A0A, 'star0', ['0']),
         (0x400000, 'reject', ['r']),
         (0x005000, 'pick', [Keycode.SPACE]),
-        # 3rd row ---------- 前へ / 次へ / 拡大 (プレビュー)
+        # 3rd row ---------- previous / next / zoom (preview)
         (0x402200, 'prev', [Keycode.LEFT_ARROW]),
         (0x402200, 'next', [Keycode.RIGHT_ARROW]),
         (0x402200, 'zoom', ['z']),
-        # 4th row ---------- 現像 (darkroom へ) / 比較 / 書出し
+        # 4th row ---------- develop (to darkroom) / compare / export
         (0x503000, 'develop', ['d']),
         (0x232323, 'compare', ['\\']),
         (0x005000, 'export', [Keycode.CONTROL, 'E']),
